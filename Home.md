@@ -6,6 +6,4 @@ Here you can find scripts and functions compatible with Octave and Matlab. Most 
 
 Anyway, all scripts and functions are briefly explained in this wiki.
 
-**_INDEX_**
-
-* 
+([DSPrado Blog](https://desperadosinfronteras.blogspot.com/) )
