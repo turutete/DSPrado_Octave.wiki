@@ -1,4 +1,4 @@
-# ** DSPrado Octave**
+# **DSPrado Octave**
 
 Welcome to DSPrado Octave repository. 
 
